@@ -1,6 +1,6 @@
 # 💰 Sistema Bancário em C# (Console)
 
-Projeto desenvolvido em C# com foco em simular operações básicas de um sistema bancário, incluindo autenticação de usuário, gerenciamento de contas e persistência de dados utilizando JSON.
+Projeto desenvolvido em C# com foco em simular operações básicas de um sistema bancário, incluindo autenticação de usuário, gerenciamento de contas .
 
 ---
 
@@ -12,7 +12,6 @@ Projeto desenvolvido em C# com foco em simular operações básicas de um sistem
 * ✅ Saque com verificação de saldo
 * ✅ Visualização de saldo
 * ✅ Histórico de transações
-* ✅ Persistência de dados com JSON (dados salvos mesmo após fechar o sistema)
 
 ---
 
@@ -23,7 +22,6 @@ Projeto desenvolvido em C# com foco em simular operações básicas de um sistem
 * Estruturas de repetição e decisão
 * Tratamento de entradas (`TryParse`)
 * Serialização e desserialização com JSON
-* Leitura e escrita de arquivos (`System.IO`)
 
 ---
 
@@ -31,7 +29,6 @@ Projeto desenvolvido em C# com foco em simular operações básicas de um sistem
 
 * C#
 * .NET
-* System.Text.Json
 
 ---
 
