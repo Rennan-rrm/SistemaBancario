@@ -21,7 +21,6 @@ Projeto desenvolvido em C# com foco em simular operações básicas de um sistem
 * Manipulação de listas (`List<T>`)
 * Estruturas de repetição e decisão
 * Tratamento de entradas (`TryParse`)
-* Serialização e desserialização com JSON
 
 ---
 
